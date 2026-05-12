@@ -1,0 +1,11 @@
+<!-- sample rectangle -->
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" style="">
+            <rect width="40" height="40" rx="10" fill="url(#gradient)"/>
+            <path d="M20 10 L20 20 L28 28 M12 28 L20 20" stroke="white" strokeWidth="3" strokeLinecap="round"/>
+            <defs>
+              <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40">
+                <stop offset="0%" stopColor="#6DDC5F"/>
+                <stop offset="100%" stopColor="#FF914D"/>
+              </linearGradient>
+            </defs>
+          </svg>

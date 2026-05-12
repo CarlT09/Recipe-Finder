@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../../Downloads/src_login"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "src_login"
+	}
+}
